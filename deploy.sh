@@ -43,14 +43,16 @@ else
 fi
 git push -u origin "${BRANCH}"
 
-echo "== 4) GitHub Pages 활성화 =="
+echo "== 4) GitHub Pages 배포 (gh-pages 브랜치) =="
+# Pickle GitHub 연결에는 Pages 설정 API 권한이 없어(Resource not accessible by integration),
+# 대신 공개 저장소에 gh-pages 브랜치를 푸시하면 GitHub이 그 브랜치 루트로 Pages를 자동 게시합니다.
+git branch -f gh-pages "${BRANCH}"
+git push -f origin "${BRANCH}:gh-pages"
 if gh api "repos/${SLUG}/pages" >/dev/null 2>&1; then
-  echo "Pages가 이미 켜져 있습니다."
+  echo "Pages가 gh-pages 브랜치 루트로 게시 중입니다."
 else
-  if ! gh api -X POST "repos/${SLUG}/pages" -f "source[branch]=${BRANCH}" -f "source[path]=/" >/dev/null 2>&1; then
-    echo "Pages 자동 활성화 권한이 없습니다(Resource not accessible by integration)."
-    echo "→ GitHub 웹 ${SLUG} 저장소 > Settings > Pages > Deploy from a branch > ${BRANCH} / (root) > Save 를 한 번 눌러 주세요."
-  fi
+  echo "Pages가 아직 꺼져 있습니다."
+  echo "→ GitHub 웹 ${SLUG} 저장소 > Settings > Pages > Deploy from a branch > gh-pages / (root) > Save 를 한 번 눌러 주세요."
 fi
 
 echo "== 5) 라이브 확인 =="
