@@ -3,7 +3,7 @@
 엘땅고 강남본점(강남탱고학원)의 주간 마케팅 성과를 한 장에 모은 정적 GitHub Pages 리포트입니다.
 가온자리한의원 주간 리포트(`gaonjari-marketing`)의 주차 탭·구성 톤을 벤치마크해 새로 만들었습니다.
 
-- 라이브: `https://fishlove0419-ux.github.io/eltango-marketing/?w=2026-12-20`
+- 라이브: `https://fishlove0419-ux.github.io/Fish/?w=2026-12-20`
 - 주차 선택: `?w=YYYY-MM-DD` (일요일 날짜). 값이 없거나 없는 주차면 가장 최신 주차를 보여 줍니다.
 - 구성: ① 반응 상위 3편 · ② 채널 한눈에 · ③ 채널별 상세 · ④ 미확인 항목 · ⑤ 이번 주 관찰과 다음 주 · ⑥ 확인된 예약·예정 + 맨 아래 **원본 데이터 검산(시트 합계·공란 경고)**
 
@@ -35,7 +35,7 @@ cd eltango-marketing
 ./deploy.sh          # 저장소가 이미 있고 Pickle GitHub 연결에 권한이 있으면 push + Pages 활성화까지 수행
 ```
 
-저장소가 아직 없을 때는 GitHub 웹(`github.com/new`)에서 공개 저장소 `fishlove0419-ux/eltango-marketing`을 만든 뒤 Pickle GitHub 앱 연결에 추가하고 `./deploy.sh`를 실행합니다. Pages 설정 권한이 없으면 저장소 Settings → Pages → Deploy from a branch → `main` / `/ (root)` → Save 를 한 번 눌러 주면 됩니다.
+저장소가 아직 없을 때는 GitHub 웹(`github.com/new`)에서 공개 저장소 `fishlove0419-ux/Fish`를 만든 뒤 Pickle GitHub 앱 연결에 추가하고 `./deploy.sh`를 실행합니다. Pages 설정 권한이 없으면 저장소 Settings → Pages → Deploy from a branch → `main` / `/ (root)` → Save 를 한 번 눌러 주면 됩니다.
 
 ## 개인정보·검색 차단
 

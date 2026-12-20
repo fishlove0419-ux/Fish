@@ -4,7 +4,7 @@
 set -euo pipefail
 
 OWNER="fishlove0419-ux"
-REPO="eltango-marketing"
+REPO="Fish"
 SLUG="${OWNER}/${REPO}"
 BRANCH="main"
 LIVE_URL="https://${OWNER}.github.io/${REPO}/"
